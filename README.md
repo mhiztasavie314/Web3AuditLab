@@ -57,4 +57,5 @@ This repository is for educational and research purposes. Exercises and findings
 
 **Status:** Active learning project.
 
-**Maintainer:** Azubuike Timothy Uche
+<!-- cspell:ignore Uche -->
+**Maintainer:** Timothy Uche
