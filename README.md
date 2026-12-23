@@ -47,15 +47,10 @@ forge test -vv
 
 ## Learning Approach
 
-Each exercise focuses on understanding contract behaviour, identifying security assumptions, reproducing potential vulnerabilities, and testing appropriate fixes.
+Each exercise focuses on understanding contract behavior, identifying security assumptions, reproducing potential vulnerabilities, and testing appropriate fixes.
 
 ## Disclaimer
 
 This repository is for educational and research purposes. Exercises and findings are not necessarily audits of production contracts.
 
 ---
-
-**Status:** Active learning project.
-
-<!-- cspell:ignore Uche -->
-**Maintainer:** Timothy Uche

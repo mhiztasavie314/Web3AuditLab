@@ -17,7 +17,8 @@ function withdraw(uint256 _amount) public {
     }
     // This is the vulnerable function
     function setOwner(address _newOwner) public {
+        require(msg.sender == owner, "Not the owner");
+       require(_newOwner != address(0), "Invalid owner");
         owner = _newOwner;
     }
-
 }
